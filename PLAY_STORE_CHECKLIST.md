@@ -86,7 +86,17 @@ Guia passo a passo para ativar o site no GitHub Pages, configurar os IDs reais d
     - *IDs de dispositivo ou outros IDs* (Advertising ID para publicidade/marketing)
   - Todos criptografados em trânsito (`HTTPS`).
 
-### 4.3. Envio da Versão
+### 4.3. Configurar Produto Único "Remover Anúncios" (R$ 9,99)
+1. Após fazer upload do `.aab` com a permissão `com.android.vending.BILLING` (`versionCode >= 2`), acesse na Google Play Console: **Monetizar com o Google Play → Produtos → Produtos únicos**.
+2. Clique em **Criar produto único** e preencha exatamente:
+   - **ID do produto:** `remove_ads` *(exatamente esse ID — usado em `BillingConfig.REMOVE_ADS_PRODUCT_ID`)*
+   - **Nome:** `Remover anúncios` (PT-BR) / `Remove ads` (EN)
+   - **Descrição:** `Remove permanentemente o banner de anúncios da tela de configuração do BatePonto.` (PT-BR) / `Permanently removes the banner ad from BatePonto's setup screen.` (EN)
+   - **Preço:** `R$ 9,99` (BRL — a Play Console converte automaticamente para os demais países)
+3. Clique em **Salvar** e depois em **Ativar**.
+4. *(Opcional, para testar sem cobrança real)*: em **Configurações → Teste de licença**, adicione seu e-mail do Google como testador de licença para testar a compra gratuita no aparelho.
+
+### 4.4. Envio da Versão
 1. Faça upload de `app-release.aab` em **Teste interno** primeiro para validar o app em um aparelho real (confirmando banner de produção, modo imersivo, toque `+1`, toque longo e drag-and-drop).
 2. *(Se sua conta Play Console for pessoal criada após nov/2023 e ainda sujeita ao requisito de novos apps)*: promova para **Teste fechado** com **12 testadores inscritos por 14 dias contínuos** antes de liberar Produção.
 3. Envie para **Produção** e acompanhe a revisão. Assim que o app aparecer na Play Store, volte ao **Google AdMob → Configurações do app** e vincule-o à listagem da Google Play!

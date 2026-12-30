@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
@@ -30,6 +31,7 @@ import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.Policy
 import androidx.compose.material.icons.rounded.PrivacyTip
 import androidx.compose.material.icons.rounded.Remove
+import androidx.compose.material.icons.rounded.WorkspacePremium
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Icon
@@ -54,6 +56,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.bateponto.app.R
+import com.bateponto.app.billing.BillingUiState
 import com.bateponto.app.domain.PlayerColorPalette
 import com.bateponto.app.domain.SmartInitials
 import com.bateponto.app.domain.model.GameState
@@ -68,6 +71,7 @@ import com.bateponto.app.ui.theme.BrandEmerald
 @Composable
 fun SetupScreen(
     state: GameState,
+    billingState: BillingUiState,
     canRequestAds: Boolean,
     isPrivacyOptionsRequired: Boolean,
     onAddPlayer: () -> Unit,
@@ -76,6 +80,7 @@ fun SetupScreen(
     onUpdatePlayerName: (String, String) -> Unit,
     onUpdatePlayerColor: (String, Long) -> Boolean,
     onStartOrSaveMatch: () -> Unit,
+    onRemoveAdsClick: () -> Unit,
     onOpenPrivacyPolicy: () -> Unit,
     onOpenPrivacyOptions: () -> Unit,
 ) {
@@ -91,6 +96,7 @@ fun SetupScreen(
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
             .statusBarsPadding()
+            .navigationBarsPadding()
             .imePadding(),
     ) {
         // Header (Minimalist Swiss Flat — Proposta 1)
@@ -123,7 +129,7 @@ fun SetupScreen(
                 )
             }
 
-            if (isPrivacyOptionsRequired) {
+            if (isPrivacyOptionsRequired && !billingState.isAdFree) {
                 IconButton(onClick = onOpenPrivacyOptions) {
                     Icon(
                         imageVector = Icons.Rounded.PrivacyTip,
@@ -202,11 +208,24 @@ fun SetupScreen(
             )
         }
 
-        // AdMob Banner exclusively on Setup / Edit screens
-        AdMobBanner(
-            canRequestAds = canRequestAds,
-            modifier = Modifier.fillMaxWidth(),
-        )
+        // Remove Ads one-time purchase strip + AdMob Banner (hidden once unlocked)
+        if (billingState.isEntitlementLoaded && !billingState.isAdFree) {
+            RemoveAdsStrip(
+                formattedPrice = billingState.formattedPrice,
+                isPurchasePending = billingState.isPurchasePending,
+                isBusy = billingState.isBusy,
+                onClick = onRemoveAdsClick,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 20.dp)
+                    .padding(bottom = 10.dp),
+            )
+
+            AdMobBanner(
+                canRequestAds = canRequestAds,
+                modifier = Modifier.fillMaxWidth(),
+            )
+        }
     }
 
     // Color picker modal
@@ -482,6 +501,54 @@ private fun PlayerSetupRow(
                     )
                 }
             }
+        }
+    }
+}
+
+@Composable
+private fun RemoveAdsStrip(
+    formattedPrice: String?,
+    isPurchasePending: Boolean,
+    isBusy: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val label = when {
+        isPurchasePending -> stringResource(R.string.remove_ads_pending)
+        !formattedPrice.isNullOrBlank() -> stringResource(R.string.remove_ads_cta_with_price, formattedPrice)
+        else -> stringResource(R.string.remove_ads_cta)
+    }
+
+    Surface(
+        onClick = onClick,
+        enabled = !isBusy && !isPurchasePending,
+        modifier = modifier,
+        shape = RoundedCornerShape(14.dp),
+        color = MaterialTheme.colorScheme.surface,
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline),
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 14.dp, vertical = 10.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.Center,
+        ) {
+            Icon(
+                imageVector = Icons.Rounded.WorkspacePremium,
+                contentDescription = null,
+                tint = BrandCobalt,
+                modifier = Modifier.size(18.dp),
+            )
+            Spacer(modifier = Modifier.width(8.dp))
+            Text(
+                text = label,
+                style = MaterialTheme.typography.labelLarge,
+                fontWeight = FontWeight.SemiBold,
+                color = MaterialTheme.colorScheme.onSurface,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
         }
     }
 }

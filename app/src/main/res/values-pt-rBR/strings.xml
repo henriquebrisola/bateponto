@@ -41,6 +41,22 @@
     <string name="menu_privacy_policy">Política de Privacidade</string>
     <string name="menu_privacy_options">Preferências de privacidade de anúncios</string>
 
+    <!-- Remover Anúncios (Compra no App) -->
+    <string name="remove_ads_cta">Remover anúncios</string>
+    <string name="remove_ads_cta_with_price">Remover anúncios · %1$s</string>
+    <string name="remove_ads_menu_desc">Pagamento único para remover o banner para sempre</string>
+    <string name="remove_ads_menu_desc_price">Pagamento único (%1$s) para remover o banner para sempre</string>
+    <string name="remove_ads_pending">Compra pendente de confirmação…</string>
+    <string name="remove_ads_active">Sem anúncios ativado</string>
+    <string name="remove_ads_restore">Restaurar compra</string>
+    <string name="billing_purchase_success">Anúncios removidos! Obrigado por apoiar o BatePonto.</string>
+    <string name="billing_purchase_pending">Sua compra está aguardando confirmação de pagamento.</string>
+    <string name="billing_already_owned">A remoção de anúncios já está ativa na sua conta.</string>
+    <string name="billing_product_unavailable">Loja indisponível no momento. Tente novamente em instantes.</string>
+    <string name="billing_purchase_failed">Não foi possível concluir a compra. Tente novamente.</string>
+    <string name="billing_restore_success">Compra restaurada! Os anúncios foram removidos.</string>
+    <string name="billing_restore_nothing">Nenhuma compra anterior encontrada nesta conta Google.</string>
+
     <!-- Modal de Edição de Pontos (Toque Longo) -->
     <string name="score_edit_title">Editar Pontuação</string>
     <string name="score_edit_current">Pontuação atual: %1$d</string>

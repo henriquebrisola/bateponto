@@ -41,6 +41,22 @@
     <string name="menu_privacy_policy">Privacy Policy</string>
     <string name="menu_privacy_options">Ad privacy preferences</string>
 
+    <!-- Remove Ads (In-App Purchase) -->
+    <string name="remove_ads_cta">Remove ads</string>
+    <string name="remove_ads_cta_with_price">Remove ads · %1$s</string>
+    <string name="remove_ads_menu_desc">One-time purchase to hide the setup banner forever</string>
+    <string name="remove_ads_menu_desc_price">One-time purchase (%1$s) to hide the setup banner forever</string>
+    <string name="remove_ads_pending">Purchase pending confirmation…</string>
+    <string name="remove_ads_active">Ad-free unlocked</string>
+    <string name="remove_ads_restore">Restore purchase</string>
+    <string name="billing_purchase_success">Ads removed! Thank you for supporting BatePonto.</string>
+    <string name="billing_purchase_pending">Your purchase is pending payment confirmation.</string>
+    <string name="billing_already_owned">Ad-free is already active on your account.</string>
+    <string name="billing_product_unavailable">Store unavailable right now. Please try again in a moment.</string>
+    <string name="billing_purchase_failed">Could not complete the purchase. Please try again.</string>
+    <string name="billing_restore_success">Purchase restored! Ads have been removed.</string>
+    <string name="billing_restore_nothing">No previous purchase found on this Google account.</string>
+
     <!-- Score Edit Modal (Long Press) -->
     <string name="score_edit_title">Edit Score</string>
     <string name="score_edit_current">Current score: %1$d</string>

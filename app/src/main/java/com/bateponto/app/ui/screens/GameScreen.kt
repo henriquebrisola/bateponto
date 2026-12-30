@@ -31,6 +31,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.DragIndicator
 import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.GridView
@@ -39,6 +40,8 @@ import androidx.compose.material.icons.rounded.Policy
 import androidx.compose.material.icons.rounded.PrivacyTip
 import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.RestartAlt
+import androidx.compose.material.icons.rounded.Restore
+import androidx.compose.material.icons.rounded.WorkspacePremium
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -88,13 +91,16 @@ import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
 import com.bateponto.app.R
+import com.bateponto.app.billing.BillingUiState
 import com.bateponto.app.domain.FabAnchor
 import com.bateponto.app.domain.GridLayoutCalculator
 import com.bateponto.app.domain.PlayerColorPalette
 import com.bateponto.app.domain.SmartInitials
 import com.bateponto.app.domain.model.Player
 import com.bateponto.app.ui.components.ScoreEditDialog
+import com.bateponto.app.ui.theme.BrandCobalt
 import com.bateponto.app.ui.theme.BrandCoral
+import com.bateponto.app.ui.theme.BrandEmerald
 import com.bateponto.app.ui.theme.SwissInk
 import kotlin.math.roundToInt
 
@@ -105,6 +111,7 @@ private val FAB_SIZE_DP = 52.dp
 @Composable
 fun GameScreen(
     players: List<Player>,
+    billingState: BillingUiState,
     isPrivacyOptionsRequired: Boolean,
     onIncrementScore: (String, Int) -> Unit,
     onSetExactScore: (String, Int) -> Unit,
@@ -112,6 +119,8 @@ fun GameScreen(
     onOpenEditPlayers: () -> Unit,
     onResetScores: () -> Unit,
     onNewMatch: () -> Unit,
+    onRemoveAdsClick: () -> Unit,
+    onRestorePurchaseClick: () -> Unit,
     onOpenPrivacyPolicy: () -> Unit,
     onOpenPrivacyOptions: () -> Unit,
 ) {
@@ -443,6 +452,44 @@ fun GameScreen(
                     color = MaterialTheme.colorScheme.outline,
                 )
 
+                if (billingState.isAdFree) {
+                    MenuActionItem(
+                        icon = Icons.Rounded.CheckCircle,
+                        title = stringResource(R.string.remove_ads_active),
+                        subtitle = null,
+                        tint = BrandEmerald,
+                        onClick = { isMenuOpen = false },
+                    )
+                } else {
+                    val removeAdsSubtitle = when {
+                        billingState.isPurchasePending -> stringResource(R.string.remove_ads_pending)
+                        !billingState.formattedPrice.isNullOrBlank() -> stringResource(
+                            R.string.remove_ads_menu_desc_price,
+                            billingState.formattedPrice,
+                        )
+                        else -> stringResource(R.string.remove_ads_menu_desc)
+                    }
+                    MenuActionItem(
+                        icon = Icons.Rounded.WorkspacePremium,
+                        title = stringResource(R.string.remove_ads_cta),
+                        subtitle = removeAdsSubtitle,
+                        tint = BrandCobalt,
+                        onClick = {
+                            isMenuOpen = false
+                            onRemoveAdsClick()
+                        },
+                    )
+                    MenuActionItem(
+                        icon = Icons.Rounded.Restore,
+                        title = stringResource(R.string.remove_ads_restore),
+                        subtitle = null,
+                        onClick = {
+                            isMenuOpen = false
+                            onRestorePurchaseClick()
+                        },
+                    )
+                }
+
                 MenuActionItem(
                     icon = Icons.Rounded.Policy,
                     title = stringResource(R.string.menu_privacy_policy),
@@ -453,7 +500,7 @@ fun GameScreen(
                     },
                 )
 
-                if (isPrivacyOptionsRequired) {
+                if (isPrivacyOptionsRequired && !billingState.isAdFree) {
                     MenuActionItem(
                         icon = Icons.Rounded.PrivacyTip,
                         title = stringResource(R.string.menu_privacy_options),
