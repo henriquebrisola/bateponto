@@ -86,15 +86,16 @@ Guia passo a passo para ativar o site no GitHub Pages, configurar os IDs reais d
     - *IDs de dispositivo ou outros IDs* (Advertising ID para publicidade/marketing)
   - Todos criptografados em trânsito (`HTTPS`).
 
-### 4.3. Configurar Produto Único "Remover Anúncios" (R$ 9,99)
+### 4.3. Configurar Produto Único "Remover Anúncios (Vitalício)" (R$ 99,00)
 1. Após fazer upload do `.aab` com a permissão `com.android.vending.BILLING` (`versionCode >= 2`), acesse na Google Play Console: **Monetizar com o Google Play → Produtos → Produtos únicos**.
 2. Clique em **Criar produto único** e preencha exatamente:
    - **ID do produto:** `remove_ads` *(exatamente esse ID — usado em `BillingConfig.REMOVE_ADS_PRODUCT_ID`)*
-   - **Nome:** `Remover anúncios` (PT-BR) / `Remove ads` (EN)
-   - **Descrição:** `Remove permanentemente o banner de anúncios da tela de configuração do BatePonto.` (PT-BR) / `Permanently removes the banner ad from BatePonto's setup screen.` (EN)
-   - **Preço:** `R$ 9,99` (BRL — a Play Console converte automaticamente para os demais países)
+   - **Nome:** `Remover anúncios (Vitalício)` (PT-BR) / `Remove Ads (Lifetime)` (EN)
+   - **Descrição:** `Remova permanentemente o banner de anúncios da tela de configuração do BatePonto com um pagamento único.` (PT-BR) / `Permanently remove the setup screen banner ad in BatePonto with a single one-time purchase.` (EN)
+   - **Preço:** `R$ 99,00` (BRL — a Play Console converte automaticamente para os demais países)
 3. Clique em **Salvar** e depois em **Ativar**.
 4. *(Opcional, para testar sem cobrança real)*: em **Configurações → Teste de licença**, adicione seu e-mail do Google como testador de licença para testar a compra gratuita no aparelho.
+5. *(Futuro)*: quando adicionar o plano mensal (`R$ 9,99/mês`), ele será criado em **Assinaturas** (`ProductType.SUBS`) sem interferir no `remove_ads` vitalício.
 
 ### 4.4. Envio da Versão
 1. Faça upload de `app-release.aab` em **Teste interno** primeiro para validar o app em um aparelho real (confirmando banner de produção, modo imersivo, toque `+1`, toque longo e drag-and-drop).
