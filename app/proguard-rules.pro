@@ -9,10 +9,10 @@
     kotlinx.serialization.KSerializer serializer(...);
 }
 
--keep,includedescriptorclasses class io.github.henriquebrisola.bateponto.domain.model.**$$serializer { *; }
--keepclassmembers class io.github.henriquebrisola.bateponto.domain.model.** {
+-keep,includedescriptorclasses class com.bateponto.app.domain.model.**$$serializer { *; }
+-keepclassmembers class com.bateponto.app.domain.model.** {
     *** Companion;
 }
--keepclasseswithmembers class io.github.henriquebrisola.bateponto.domain.model.** {
+-keepclasseswithmembers class com.bateponto.app.domain.model.** {
     kotlinx.serialization.KSerializer serializer(...);
 }

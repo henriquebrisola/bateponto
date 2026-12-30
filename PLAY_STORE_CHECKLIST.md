@@ -62,7 +62,7 @@ Guia passo a passo para ativar o site no GitHub Pages, configurar os IDs reais d
 ## 4. Configurar e Enviar no Google Play Console
 
 ### 4.1. Criar o App e Ficha Principal da Loja
-- **Pacote (`applicationId`):** `io.github.henriquebrisola.bateponto`
+- **Pacote (`applicationId`):** `com.bateponto.app`
 - **Idioma padrão:** Inglês (`en-US`) com tradução para Português do Brasil (`pt-BR`):
   - **PT-BR — Nome do app:** `BatePonto: Placar de Mesa`
   - **EN — App name:** `BatePonto: Board Game Score`

@@ -2,7 +2,7 @@
 
 Aplicativo Android nativo (Kotlin + Jetpack Compose + Material 3) para contagem rápida de pontos em jogos de tabuleiro.
 
-- **Package / `applicationId`:** `io.github.henriquebrisola.bateponto`
+- **Package / `applicationId`:** `com.bateponto.app`
 - **Google Play (PT-BR):** `BatePonto: Placar de Mesa`
 - **Google Play (EN):** `BatePonto: Board Game Score`
 - **Site & Política de Privacidade:** https://henriquebrisola.github.io/bateponto

@@ -10,7 +10,7 @@ Aplicativo Android nativo, rápido e intuitivo para contagem de pontos em jogos 
 - **Títulos na Google Play Store:**
   - **PT-BR:** `BatePonto: Placar de Mesa`
   - **EN:** `BatePonto: Board Game Score`
-- **Identificador do pacote (`applicationId`):** `io.github.henriquebrisola.bateponto`
+- **Identificador do pacote (`applicationId`):** `com.bateponto.app`
 - **Repositório GitHub:** `https://github.com/henriquebrisola/bateponto`
 - **URL do site / GitHub Pages:** `https://henriquebrisola.github.io/bateponto`
 - **Stack Técnica:** Kotlin nativo + Jetpack Compose + Material 3
@@ -98,7 +98,7 @@ Cada bloco exibe o identificador mais curto e inequívoco possível do jogador, 
    - Algoritmo completo de **Iniciais Inteligentes** (incluindo casos de borda)
 
 ### Fase 2: Desenvolvimento Android (Kotlin + Jetpack Compose)
-1. Estruturar o projeto Android **BatePonto** (`io.github.henriquebrisola.bateponto`), suporte bilíngue (EN / PT-BR) e ícone adaptativo oficial.
+1. Estruturar o projeto Android **BatePonto** (`com.bateponto.app`), suporte bilíngue (EN / PT-BR) e ícone adaptativo oficial.
 2. Implementar a camada de domínio + **testes unitários** cobrindo:
    - Algoritmo de iniciais inteligentes (colisões, prefixos exatos, duplicados, acentos, emojis e nomes vazios)
    - Unicidade de cores, geração dinâmica e cálculo de contraste

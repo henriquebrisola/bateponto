@@ -28,12 +28,12 @@ val releaseAdMobAppId = propOrDefault("ADMOB_APP_ID", testAdMobAppId)
 val releaseAdMobBannerUnitId = propOrDefault("ADMOB_BANNER_AD_UNIT_ID", testAdMobBannerUnitId)
 
 android {
-    namespace = "io.github.henriquebrisola.bateponto"
+    namespace = "com.bateponto.app"
     compileSdk = 36
     buildToolsVersion = "35.0.0"
 
     defaultConfig {
-        applicationId = "io.github.henriquebrisola.bateponto"
+        applicationId = "com.bateponto.app"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
