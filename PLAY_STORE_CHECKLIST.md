@@ -90,6 +90,7 @@ Guia passo a passo para ativar o site no GitHub Pages, configurar os IDs reais d
 1. Após fazer upload do `.aab` com a permissão `com.android.vending.BILLING` (`versionCode >= 2`), acesse na Google Play Console: **Monetizar com o Google Play → Produtos → Produtos únicos**.
 2. Clique em **Criar produto único** e preencha exatamente:
    - **ID do produto:** `remove_ads` *(exatamente esse ID — usado em `BillingConfig.REMOVE_ADS_PRODUCT_ID`)*
+   - **ID da opção de compra:** `lifetime` *(tipo: Compra / Buy — usado em `BillingConfig.REMOVE_ADS_PURCHASE_OPTION_ID`, com fallback automático para a primeira oferta ativa)*
    - **Nome:** `Remover anúncios (Vitalício)` (PT-BR) / `Remove Ads (Lifetime)` (EN)
    - **Descrição:** `Remova permanentemente o banner de anúncios da tela de configuração do BatePonto com um pagamento único.` (PT-BR) / `Permanently remove the setup screen banner ad in BatePonto with a single one-time purchase.` (EN)
    - **Preço:** `R$ 99,00` (BRL — a Play Console converte automaticamente para os demais países)

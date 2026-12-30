@@ -137,12 +137,16 @@ class BillingManager(
                     return@launch
                 }
 
-                val productParams = BillingFlowParams.ProductDetailsParams.newBuilder()
+                val selectedOffer = selectOneTimeOffer(details)
+                val productParamsBuilder = BillingFlowParams.ProductDetailsParams.newBuilder()
                     .setProductDetails(details)
-                    .build()
+                val offerToken = selectedOffer?.offerToken
+                if (!offerToken.isNullOrBlank()) {
+                    productParamsBuilder.setOfferToken(offerToken)
+                }
 
                 val flowParams = BillingFlowParams.newBuilder()
-                    .setProductDetailsParamsList(listOf(productParams))
+                    .setProductDetailsParamsList(listOf(productParamsBuilder.build()))
                     .build()
 
                 val result = billingClient.launchBillingFlow(activity, flowParams)
@@ -238,9 +242,18 @@ class BillingManager(
             ?.firstOrNull { it.productId == BillingConfig.REMOVE_ADS_PRODUCT_ID }
         removeAdsProductDetails = details
 
-        val price = details?.oneTimePurchaseOfferDetails?.formattedPrice
+        val price = details?.let { selectOneTimeOffer(it)?.formattedPrice }
         _uiState.update { it.copy(formattedPrice = price) }
         return details
+    }
+
+    private fun selectOneTimeOffer(
+        details: ProductDetails,
+    ): ProductDetails.OneTimePurchaseOfferDetails? {
+        val offers = details.oneTimePurchaseOfferDetailsList.orEmpty()
+        return offers.firstOrNull { it.purchaseOptionId == BillingConfig.REMOVE_ADS_PURCHASE_OPTION_ID }
+            ?: offers.firstOrNull()
+            ?: details.oneTimePurchaseOfferDetails
     }
 
     private suspend fun queryPurchasesInternal(userInitiated: Boolean) {

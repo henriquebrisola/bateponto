@@ -6,6 +6,12 @@ object BillingConfig {
      * (Monetize -> Products -> One-time products).
      */
     const val REMOVE_ADS_PRODUCT_ID = "remove_ads"
+
+    /**
+     * Preferred Purchase Option ID for the lifetime remove_ads product in Google Play Console.
+     * BillingManager falls back to the first available offer if another ID is configured.
+     */
+    const val REMOVE_ADS_PURCHASE_OPTION_ID = "lifetime"
 }
 
 data class PurchaseSnapshot(
