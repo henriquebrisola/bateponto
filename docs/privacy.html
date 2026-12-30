@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade / Privacy Policy — BatePonto</title>
+  <style>
+    :root {
+      --canvas: #F8F9FA;
+      --surface: #FFFFFF;
+      --border: #E0E4EA;
+      --ink: #181A1F;
+      --muted: #5E6573;
+      --accent: #2979FF;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.68;
+    }
+
+    header {
+      padding: 18px 24px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .header-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .back-link {
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 1.08rem;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--canvas);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .lang-btn.active {
+      background: var(--ink);
+      color: var(--surface);
+    }
+
+    main {
+      max-width: 800px;
+      margin: 36px auto 64px;
+      padding: 0 24px;
+    }
+
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 36px;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      font-weight: 850;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      font-size: 1.18rem;
+      font-weight: 750;
+      margin: 26px 0 10px;
+    }
+
+    p, li {
+      color: #2D313A;
+      font-size: 0.98rem;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+
+    a { color: var(--accent); }
+
+    .hidden { display: none; }
+
+    @media (max-width: 600px) {
+      article { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="back-link" href="./">← BatePonto</a>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button class="lang-btn active" id="btn-pt" type="button">PT-BR</button>
+        <button class="lang-btn" id="btn-en" type="button">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PORTUGUÊS (BRASIL) -->
+    <article id="policy-pt">
+      <h1>Política de Privacidade — BatePonto</h1>
+      <p class="updated">Última atualização: 30 de dezembro de 2026 · Pacote: <code>io.github.henriquebrisola.bateponto</code></p>
+
+      <p>
+        Esta Política de Privacidade descreve como o aplicativo <strong>BatePonto</strong> (desenvolvido por Henrique Brisola) trata informações quando você o utiliza em dispositivos Android.
+      </p>
+
+      <h2>1. Dados da Partida (Armazenamento Exclusivamente Local)</h2>
+      <p>
+        O BatePonto não exige criação de conta, login, e-mail ou cadastro pessoal. Todas as informações criadas durante o uso do aplicativo — incluindo nomes opcionais dos jogadores, cores escolhidas, pontuações e organização dos blocos na mesa — são salvas <strong>exclusivamente no armazenamento local do seu dispositivo</strong> (via Android Jetpack DataStore) para restaurar sua partida caso o app seja fechado.
+      </p>
+      <p>
+        O desenvolvedor não coleta, não acessa, não transmite e não armazena esses dados em servidores externos.
+      </p>
+
+      <h2>2. Anúncios e Serviços de Terceiros (Google AdMob e UMP)</h2>
+      <p>
+        Para manter o aplicativo gratuito, o BatePonto exibe um banner de anúncios exclusivamente nas telas de configuração/edição de jogadores por meio do <strong>Google AdMob</strong> (Google LLC). Nenhum anúncio é exibido na tela principal de jogo.
+      </p>
+      <p>
+        O SDK do Google AdMob pode coletar e processar dados do dispositivo para veiculação, limitação de frequência, prevenção de fraudes e medição de desempenho de anúncios, incluindo:
+      </p>
+      <ul>
+        <li>Identificador de publicidade do Android (<code>AD_ID</code> / Advertising ID);</li>
+        <li>Localização aproximada (derivada do endereço IP);</li>
+        <li>Informações técnicas do dispositivo, diagnósticos de falhas e interações com anúncios.</li>
+      </ul>
+      <p>
+        Nas regiões onde o consentimento é exigido por lei (como Espaço Econômico Europeu, Reino Unido e Suíça), utilizamos a <strong>Google User Messaging Platform (UMP)</strong> para solicitar e respeitar suas escolhas de privacidade. Quando aplicável, você pode alterar essas preferências a qualquer momento pelo menu do aplicativo.
+      </p>
+      <p>
+        Para saber mais sobre como o Google trata dados de publicidade, consulte:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a> e
+        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Como o Google usa informações em apps parceiros</a>.
+      </p>
+
+      <h2>3. Controle, Exclusão de Dados e Preferências de Anúncios</h2>
+      <ul>
+        <li><strong>Dados locais da partida:</strong> Você pode apagá-los a qualquer momento usando "Nova partida" no aplicativo, limpando o armazenamento do app nas configurações do Android ou desinstalando o BatePonto.</li>
+        <li><strong>Anúncios personalizados:</strong> Você pode redefinir ou desativar o ID de publicidade nas configurações do seu aparelho Android (<em>Configurações → Google → Anúncios</em>).</li>
+      </ul>
+
+      <h2>4. Privacidade de Crianças</h2>
+      <p>
+        O BatePonto é voltado ao público geral (maiores de 13 anos) e não coleta intencionalmente informações pessoais de crianças.
+      </p>
+
+      <h2>5. Alterações e Contato</h2>
+      <p>
+        Esta política pode ser atualizada periodicamente para refletir melhorias no aplicativo ou exigências legais. A versão vigente estará sempre disponível nesta página.
+      </p>
+      <p>
+        Em caso de dúvidas sobre privacidade, entre em contato pelo repositório oficial do projeto:
+        <a href="https://github.com/henriquebrisola/bateponto/issues" target="_blank" rel="noopener">github.com/henriquebrisola/bateponto</a>.
+      </p>
+    </article>
+
+    <!-- ENGLISH -->
+    <article id="policy-en" class="hidden">
+      <h1>Privacy Policy — BatePonto</h1>
+      <p class="updated">Last updated: December 30, 2026 · Package: <code>io.github.henriquebrisola.bateponto</code></p>
+
+      <p>
+        This Privacy Policy explains how the <strong>BatePonto</strong> Android application (developed by Henrique Brisola) handles information when you use the app.
+      </p>
+
+      <h2>1. Match Data (Stored Strictly Locally)</h2>
+      <p>
+        BatePonto does not require an account, login, email address, or registration. All game data you enter — including optional player names, selected colors, scores, and table tile positions — is stored <strong>exclusively on your device</strong> (using Android Jetpack DataStore) so your match resumes automatically if the app is closed.
+      </p>
+      <p>
+        The developer does not collect, access, transmit, or store your match data on external servers.
+      </p>
+
+      <h2>2. Advertising &amp; Third-Party Services (Google AdMob &amp; UMP)</h2>
+      <p>
+        To keep the app free, BatePonto displays a banner advertisement solely on setup and player-editing screens through <strong>Google AdMob</strong> (Google LLC). No ads are shown on the active full-screen game screen.
+      </p>
+      <p>
+        The Google AdMob SDK may collect and process device signals for ad delivery, frequency capping, fraud prevention, and ad performance measurement, including:
+      </p>
+      <ul>
+        <li>Android Advertising ID (<code>AD_ID</code>);</li>
+        <li>Approximate location (derived from IP address);</li>
+        <li>Device metadata, crash diagnostics, and ad interaction events.</li>
+      </ul>
+      <p>
+        In regions where user consent is legally required (such as the EEA, UK, and Switzerland), BatePonto uses the <strong>Google User Messaging Platform (UMP)</strong> to request and honor your consent preferences. Where applicable, you can update your choices at any time from the app's menu.
+      </p>
+      <p>
+        For details on how Google handles advertising data, please review the
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and
+        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Technologies</a>.
+      </p>
+
+      <h2>3. Your Choices &amp; Data Deletion</h2>
+      <ul>
+        <li><strong>Local match data:</strong> You can clear all local match state anytime via "New match" inside the app, by clearing app storage in Android Settings, or by uninstalling BatePonto.</li>
+        <li><strong>Ad personalization:</strong> You can reset or delete your Advertising ID in your Android device settings (<em>Settings → Google → Ads</em>).</li>
+      </ul>
+
+      <h2>4. Children's Privacy</h2>
+      <p>
+        BatePonto is intended for general audiences (ages 13 and older) and does not knowingly collect personal information from children.
+      </p>
+
+      <h2>5. Updates &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy periodically to reflect app updates or legal requirements. The latest version is always published on this page.
+      </p>
+      <p>
+        If you have privacy questions, please reach out via the official repository:
+        <a href="https://github.com/henriquebrisola/bateponto/issues" target="_blank" rel="noopener">github.com/henriquebrisola/bateponto</a>.
+      </p>
+    </article>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const isPt = lang === "pt";
+      document.documentElement.lang = isPt ? "pt-BR" : "en";
+      document.getElementById("policy-pt").classList.toggle("hidden", !isPt);
+      document.getElementById("policy-en").classList.toggle("hidden", isPt);
+      document.getElementById("btn-pt").classList.toggle("active", isPt);
+      document.getElementById("btn-en").classList.toggle("active", !isPt);
+    }
+
+    document.getElementById("btn-pt").addEventListener("click", () => setLang("pt"));
+    document.getElementById("btn-en").addEventListener("click", () => setLang("en"));
+
+    const initialLang = (navigator.language || "pt").toLowerCase().startsWith("pt") ? "pt" : "en";
+    setLang(initialLang);
+  </script>
+</body>
+</html>

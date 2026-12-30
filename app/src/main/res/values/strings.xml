@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BatePonto</string>
+    <string name="app_subtitle">Board Game Score</string>
+
+    <!-- Setup / Edit Players -->
+    <string name="setup_players_section">Players</string>
+    <string name="setup_edit_title">Edit Players</string>
+    <string name="setup_edit_subtitle">Scores of existing players will be kept</string>
+    <string name="setup_player_count_one">1 player</string>
+    <string name="setup_player_count_many">%1$d players</string>
+    <string name="setup_player_name_hint">Player %1$d (optional)</string>
+    <string name="setup_add_player">Add player</string>
+    <string name="setup_remove_player">Remove player</string>
+    <string name="setup_start_game">Start Match</string>
+    <string name="setup_save_changes">Back to Match</string>
+    <string name="setup_change_color">Change color</string>
+    <string name="setup_player_score_badge">%1$d pts</string>
+    <string name="setup_fallback_prefix">P</string>
+
+    <!-- Color Picker -->
+    <string name="color_picker_title">Choose Player Color</string>
+    <string name="color_picker_in_use_hint">Colors marked with a dot are already in use</string>
+    <string name="color_picker_generate_more">Generate new unique color</string>
+
+    <!-- Game Screen & Menu -->
+    <string name="game_menu_cd">Open match menu</string>
+    <string name="game_reorder_banner">Drag tiles to match seats around the table</string>
+    <string name="game_reorder_done">Done</string>
+    <string name="game_tap_hint">Tap +1 · Hold to edit</string>
+
+    <string name="menu_title">Match Menu</string>
+    <string name="menu_reorder_table">Rearrange table</string>
+    <string name="menu_reorder_table_desc">Drag and drop tiles to match physical seats</string>
+    <string name="menu_edit_players">Edit players</string>
+    <string name="menu_edit_players_desc">Add, remove, rename or recolor without losing scores</string>
+    <string name="menu_reset_scores">Reset scores</string>
+    <string name="menu_reset_scores_desc">Set all scores back to 0</string>
+    <string name="menu_new_match">New match</string>
+    <string name="menu_new_match_desc">Clear players and start fresh</string>
+    <string name="menu_privacy_policy">Privacy Policy</string>
+    <string name="menu_privacy_options">Ad privacy preferences</string>
+
+    <!-- Score Edit Modal (Long Press) -->
+    <string name="score_edit_title">Edit Score</string>
+    <string name="score_edit_current">Current score: %1$d</string>
+    <string name="score_edit_quick_actions">Quick adjust</string>
+    <string name="score_edit_custom_label">Custom value</string>
+    <string name="score_edit_custom_placeholder">e.g. 15 or -3</string>
+    <string name="score_edit_subtract">Subtract</string>
+    <string name="score_edit_add">Add</string>
+    <string name="score_edit_set_exact">Set exact</string>
+    <string name="score_edit_done">Done</string>
+    <string name="score_edit_invalid_number">Enter a valid whole number</string>
+
+    <!-- Confirmation Dialogs -->
+    <string name="confirm_reset_title">Reset all scores?</string>
+    <string name="confirm_reset_message">All player scores will return to 0. Players, colors and table positions will stay the same.</string>
+    <string name="confirm_reset_action">Reset to 0</string>
+
+    <string name="confirm_new_match_title">Start a new match?</string>
+    <string name="confirm_new_match_message">Current scores and player setup will be cleared.</string>
+    <string name="confirm_new_match_action">New match</string>
+
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+</resources>

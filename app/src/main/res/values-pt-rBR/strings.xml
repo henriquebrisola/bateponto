@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BatePonto</string>
+    <string name="app_subtitle">Placar de Mesa</string>
+
+    <!-- Setup / Editar Jogadores -->
+    <string name="setup_players_section">Jogadores</string>
+    <string name="setup_edit_title">Editar Jogadores</string>
+    <string name="setup_edit_subtitle">As pontuações dos jogadores mantidos serão preservadas</string>
+    <string name="setup_player_count_one">1 jogador</string>
+    <string name="setup_player_count_many">%1$d jogadores</string>
+    <string name="setup_player_name_hint">Jogador %1$d (opcional)</string>
+    <string name="setup_add_player">Adicionar jogador</string>
+    <string name="setup_remove_player">Remover jogador</string>
+    <string name="setup_start_game">Iniciar Partida</string>
+    <string name="setup_save_changes">Voltar à Partida</string>
+    <string name="setup_change_color">Trocar cor</string>
+    <string name="setup_player_score_badge">%1$d pts</string>
+    <string name="setup_fallback_prefix">J</string>
+
+    <!-- Seletor de Cor -->
+    <string name="color_picker_title">Escolher Cor do Jogador</string>
+    <string name="color_picker_in_use_hint">Cores marcadas já estão em uso por outro jogador</string>
+    <string name="color_picker_generate_more">Gerar nova cor única</string>
+
+    <!-- Tela de Jogo e Menu -->
+    <string name="game_menu_cd">Abrir menu da partida</string>
+    <string name="game_reorder_banner">Arraste os blocos para espelhar as posições na mesa</string>
+    <string name="game_reorder_done">Concluir</string>
+    <string name="game_tap_hint">Toque +1 · Segure para editar</string>
+
+    <string name="menu_title">Menu da Partida</string>
+    <string name="menu_reorder_table">Reorganizar mesa</string>
+    <string name="menu_reorder_table_desc">Arraste e solte os blocos conforme os lugares na mesa</string>
+    <string name="menu_edit_players">Editar jogadores</string>
+    <string name="menu_edit_players_desc">Adicionar, remover, renomear ou trocar cores sem perder pontos</string>
+    <string name="menu_reset_scores">Recomeçar contagem</string>
+    <string name="menu_reset_scores_desc">Zerar todas as pontuações para 0</string>
+    <string name="menu_new_match">Nova partida</string>
+    <string name="menu_new_match_desc">Redefinir jogadores e começar do zero</string>
+    <string name="menu_privacy_policy">Política de Privacidade</string>
+    <string name="menu_privacy_options">Preferências de privacidade de anúncios</string>
+
+    <!-- Modal de Edição de Pontos (Toque Longo) -->
+    <string name="score_edit_title">Editar Pontuação</string>
+    <string name="score_edit_current">Pontuação atual: %1$d</string>
+    <string name="score_edit_quick_actions">Ajuste rápido</string>
+    <string name="score_edit_custom_label">Valor personalizado</string>
+    <string name="score_edit_custom_placeholder">ex.: 15 ou -3</string>
+    <string name="score_edit_subtract">Subtrair</string>
+    <string name="score_edit_add">Somar</string>
+    <string name="score_edit_set_exact">Definir</string>
+    <string name="score_edit_done">Concluir</string>
+    <string name="score_edit_invalid_number">Digite um número inteiro válido</string>
+
+    <!-- Diálogos de Confirmação -->
+    <string name="confirm_reset_title">Recomeçar contagem?</string>
+    <string name="confirm_reset_message">Todas as pontuações voltarão para 0. Os jogadores, cores e posições na mesa serão mantidos.</string>
+    <string name="confirm_reset_action">Zerar pontos</string>
+
+    <string name="confirm_new_match_title">Iniciar nova partida?</string>
+    <string name="confirm_new_match_message">As pontuações atuais e a configuração de jogadores serão apagadas.</string>
+    <string name="confirm_new_match_action">Nova partida</string>
+
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_close">Fechar</string>
+</resources>

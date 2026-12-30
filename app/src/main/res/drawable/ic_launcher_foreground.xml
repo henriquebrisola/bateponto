@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle ambient drop shadow under the center medallion -->
+    <path
+        android:fillColor="#20000000"
+        android:pathData="M54,31.7 A23.5,23.5 0 1,1 53.99,31.7 Z" />
+
+    <!-- Centered white medallion (well inside 66dp Adaptive Icon safe zone) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30.5 A23.5,23.5 0 1,1 53.99,30.5 Z" />
+
+    <!-- Geometric '+' symbol -->
+    <path
+        android:fillColor="#181A1F"
+        android:pathData="M41.5,52.6 H53.5 V56.0 H41.5 Z" />
+    <path
+        android:fillColor="#181A1F"
+        android:pathData="M45.8,48.3 H49.2 V60.3 H45.8 Z" />
+
+    <!-- Geometric '1' numeral -->
+    <path
+        android:fillColor="#181A1F"
+        android:pathData="M62.2,44.0 L66.4,44.0 L66.4,64.0 L62.2,64.0 L62.2,49.4 L58.8,52.0 L56.6,49.1 Z" />
+</vector>

@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Monochrome themed icon (Android 13+): clean Swiss circle ring + 4 quadrant ticks + bold '+1' -->
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M54,28 A26,26 0 1,1 53.99,28 Z M54,32.5 A21.5,21.5 0 1,0 54.01,32.5 Z" />
+
+    <!-- 4 short axis ticks referencing the 4-quadrant board grid -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M52.4,21 H55.6 V29 H52.4 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M52.4,79 H55.6 V87 H52.4 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M21,52.4 H29 V55.6 H21 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M79,52.4 H87 V55.6 H79 Z" />
+
+    <!-- Geometric '+' symbol -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M42.2,52.7 H53.2 V55.9 H42.2 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M46.1,48.8 H49.3 V59.8 H46.1 Z" />
+
+    <!-- Geometric '1' numeral -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M61.6,44.8 L65.6,44.8 L65.6,63.2 L61.6,63.2 L61.6,49.8 L58.4,52.2 L56.4,49.5 Z" />
+</vector>

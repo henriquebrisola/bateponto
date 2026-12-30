@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Crisp white Swiss cross-dividers underneath the 4 color quadrants -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,0 H108 V108 H0 Z" />
+
+    <!-- Top-Left: Coral Red -->
+    <path
+        android:fillColor="#EF5350"
+        android:pathData="M0,0 H52.5 V52.5 H0 Z" />
+
+    <!-- Top-Right: Cobalt Blue -->
+    <path
+        android:fillColor="#2979FF"
+        android:pathData="M55.5,0 H108 V52.5 H55.5 Z" />
+
+    <!-- Bottom-Left: Amber Yellow -->
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M0,55.5 H52.5 V108 H0 Z" />
+
+    <!-- Bottom-Right: Emerald Teal -->
+    <path
+        android:fillColor="#26A69A"
+        android:pathData="M55.5,55.5 H108 V108 H55.5 Z" />
+</vector>
